@@ -1,0 +1,41 @@
+[
+  { "sku": "DELL-XPS15-9570", "component": "motherboard", "unitsSold": 15000, "warrantyClaims": 2700 },
+  { "sku": "DELL-XPS15-9570", "component": "display", "unitsSold": 15000, "warrantyClaims": 450 },
+  { "sku": "DELL-XPS15-9570", "component": "battery", "unitsSold": 15000, "warrantyClaims": 1050 },
+  { "sku": "DELL-XPS15-9570", "component": "keyboard", "unitsSold": 15000, "warrantyClaims": 300 },
+  { "sku": "DELL-XPS15-9570", "component": "ram", "unitsSold": 15000, "warrantyClaims": 75 },
+  { "sku": "DELL-XPS15-9570", "component": "storage", "unitsSold": 15000, "warrantyClaims": 150 },
+  { "sku": "DELL-XPS15-9570", "component": "chassis", "unitsSold": 15000, "warrantyClaims": 225 },
+
+  { "sku": "HP-SPECTRE-X360-13", "component": "motherboard", "unitsSold": 9000, "warrantyClaims": 720 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "display", "unitsSold": 9000, "warrantyClaims": 990 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "battery", "unitsSold": 9000, "warrantyClaims": 450 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "keyboard", "unitsSold": 9000, "warrantyClaims": 180 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "ram", "unitsSold": 9000, "warrantyClaims": 45 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "storage", "unitsSold": 9000, "warrantyClaims": 90 },
+  { "sku": "HP-SPECTRE-X360-13", "component": "chassis", "unitsSold": 9000, "warrantyClaims": 135 },
+
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "motherboard", "unitsSold": 12000, "warrantyClaims": 840 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "display", "unitsSold": 12000, "warrantyClaims": 360 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "battery", "unitsSold": 12000, "warrantyClaims": 960 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "keyboard", "unitsSold": 12000, "warrantyClaims": 120 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "ram", "unitsSold": 12000, "warrantyClaims": 60 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "storage", "unitsSold": 12000, "warrantyClaims": 84 },
+  { "sku": "LENOVO-X1-CARBON-G7", "component": "chassis", "unitsSold": 12000, "warrantyClaims": 96 },
+
+  { "sku": "APPLE-MBP13-2019", "component": "motherboard", "unitsSold": 20000, "warrantyClaims": 1600 },
+  { "sku": "APPLE-MBP13-2019", "component": "display", "unitsSold": 20000, "warrantyClaims": 400 },
+  { "sku": "APPLE-MBP13-2019", "component": "battery", "unitsSold": 20000, "warrantyClaims": 800 },
+  { "sku": "APPLE-MBP13-2019", "component": "keyboard", "unitsSold": 20000, "warrantyClaims": 3400 },
+  { "sku": "APPLE-MBP13-2019", "component": "ram", "unitsSold": 20000, "warrantyClaims": 40 },
+  { "sku": "APPLE-MBP13-2019", "component": "storage", "unitsSold": 20000, "warrantyClaims": 100 },
+  { "sku": "APPLE-MBP13-2019", "component": "chassis", "unitsSold": 20000, "warrantyClaims": 120 },
+
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "motherboard", "unitsSold": 7000, "warrantyClaims": 560 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "display", "unitsSold": 7000, "warrantyClaims": 140 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "battery", "unitsSold": 7000, "warrantyClaims": 210 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "keyboard", "unitsSold": 7000, "warrantyClaims": 70 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "ram", "unitsSold": 7000, "warrantyClaims": 35 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "storage", "unitsSold": 7000, "warrantyClaims": 49 },
+  { "sku": "ASUS-ROG-ZEPHYRUS-G14", "component": "chassis", "unitsSold": 7000, "warrantyClaims": 63 }
+]

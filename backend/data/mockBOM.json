@@ -1,0 +1,82 @@
+[
+  {
+    "sku": "DELL-XPS15-9570",
+    "modelName": "Dell XPS 15 9570",
+    "category": "Laptop",
+    "msrp": 1799,
+    "launchYear": 2018,
+    "components": [
+      { "name": "Motherboard", "category": "motherboard", "cost": 320 },
+      { "name": "4K UHD Display Assembly", "category": "display", "cost": 280 },
+      { "name": "Battery Pack", "category": "battery", "cost": 60 },
+      { "name": "Backlit Keyboard", "category": "keyboard", "cost": 40 },
+      { "name": "16GB RAM Module", "category": "ram", "cost": 90 },
+      { "name": "512GB NVMe SSD", "category": "storage", "cost": 110 },
+      { "name": "Aluminum Chassis", "category": "chassis", "cost": 150 }
+    ]
+  },
+  {
+    "sku": "HP-SPECTRE-X360-13",
+    "modelName": "HP Spectre x360 13",
+    "category": "Laptop",
+    "msrp": 1449,
+    "launchYear": 2019,
+    "components": [
+      { "name": "Motherboard", "category": "motherboard", "cost": 260 },
+      { "name": "OLED Touch Display", "category": "display", "cost": 240 },
+      { "name": "Battery Pack", "category": "battery", "cost": 55 },
+      { "name": "Backlit Keyboard", "category": "keyboard", "cost": 35 },
+      { "name": "16GB RAM Module", "category": "ram", "cost": 85 },
+      { "name": "512GB NVMe SSD", "category": "storage", "cost": 100 },
+      { "name": "Convertible Hinge Chassis", "category": "chassis", "cost": 130 }
+    ]
+  },
+  {
+    "sku": "LENOVO-X1-CARBON-G7",
+    "modelName": "Lenovo ThinkPad X1 Carbon Gen 7",
+    "category": "Laptop",
+    "msrp": 1699,
+    "launchYear": 2019,
+    "components": [
+      { "name": "Motherboard", "category": "motherboard", "cost": 300 },
+      { "name": "FHD Display Assembly", "category": "display", "cost": 200 },
+      { "name": "Battery Pack", "category": "battery", "cost": 58 },
+      { "name": "Backlit Keyboard", "category": "keyboard", "cost": 42 },
+      { "name": "16GB RAM Module", "category": "ram", "cost": 88 },
+      { "name": "1TB NVMe SSD", "category": "storage", "cost": 150 },
+      { "name": "Carbon Fiber Chassis", "category": "chassis", "cost": 170 }
+    ]
+  },
+  {
+    "sku": "APPLE-MBP13-2019",
+    "modelName": "MacBook Pro 13 2019",
+    "category": "Laptop",
+    "msrp": 1799,
+    "launchYear": 2019,
+    "components": [
+      { "name": "Logic Board", "category": "motherboard", "cost": 350 },
+      { "name": "Retina Display Assembly", "category": "display", "cost": 310 },
+      { "name": "Battery Pack", "category": "battery", "cost": 65 },
+      { "name": "Butterfly Keyboard", "category": "keyboard", "cost": 45 },
+      { "name": "16GB RAM (Soldered)", "category": "ram", "cost": 95 },
+      { "name": "512GB SSD", "category": "storage", "cost": 120 },
+      { "name": "Unibody Aluminum Chassis", "category": "chassis", "cost": 180 }
+    ]
+  },
+  {
+    "sku": "ASUS-ROG-ZEPHYRUS-G14",
+    "modelName": "ASUS ROG Zephyrus G14",
+    "category": "Laptop",
+    "msrp": 1449,
+    "launchYear": 2020,
+    "components": [
+      { "name": "Motherboard", "category": "motherboard", "cost": 280 },
+      { "name": "QHD 120Hz Display Assembly", "category": "display", "cost": 220 },
+      { "name": "Battery Pack", "category": "battery", "cost": 62 },
+      { "name": "RGB Keyboard", "category": "keyboard", "cost": 38 },
+      { "name": "16GB RAM Module", "category": "ram", "cost": 90 },
+      { "name": "1TB NVMe SSD", "category": "storage", "cost": 140 },
+      { "name": "Magnesium-Alloy Chassis", "category": "chassis", "cost": 160 }
+    ]
+  }
+]
